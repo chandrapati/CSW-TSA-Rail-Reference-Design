@@ -742,7 +742,7 @@ Authoritative source(s) for the **TSA Rail Security Directive**. Always validate
 
 - [TSA Security Directives and Emergency Amendments](https://www.tsa.gov/sd-and-ea) — the authoritative index, including the current revision letter
 - [SD 1580/82-2022-01E and transmittal memo](https://www.tsa.gov/sites/default/files/signed_security_directive_1580_82-2022-01e_and_transmittal_memo_508c.pdf)
-- [SD 1582-21-01 series](https://www.tsa.gov/sites/default/files/security_directive_1582-21-01c_and_memo_508c.pdf) — public transportation and passenger railroad
+- [SD 1582-21-01E and transmittal memo](https://www.tsa.gov/sites/default/files/signed_security-directive-1582-21-01e-and-transmittal-memo_508c.pdf) — public transportation and passenger railroad
 - [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — referenced directly by Section III.E.2.b
 - [NIST SP 800-63 Digital Identity Guidelines](https://csrc.nist.gov/publications/detail/sp/800-63/3/final) — referenced by Section III.C.1
 - Cisco Secure Workload — [product documentation](https://www.cisco.com/c/en/us/support/security/secure-workload/series.html)
